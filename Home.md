@@ -5,6 +5,7 @@ async-framework是基于开源框架Disruptor的一个封装，集成了基础�
 
 ## 结构
 ![async](https://raw.githubusercontent.com/leo27lijiang/async-framework/master/docs/async.png)
+
 1. 由左至右的Flow代表的是业务的方向，业务是按照Flow的定义依次经过对于的队列(Queue)，队列是可以并行的。
 1. 每一个流程都与队列容器(Container)关联，在Flow的流程中，每个事件对应一个队列，每个队列都有一个处理句柄，同时在Flow中有每个事件经过队列处理后的状态。
 1. 队列可以使用指定数量的线程来处理与之关联的事件，通过EventLlistener来处理事件，同队列内的事件是相同的事件类型，只是事件传递的数据不一样。
